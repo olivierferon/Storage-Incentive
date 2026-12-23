@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Optimal incentives for energy storage devices: replication code"
+authors:
+  - family-names: "Aïd"
+    given-names: "René"
+  - family-names: "Féron"
+    given-names: "Olivier"
+  - family-names: "Touzi"
+    given-names: "Nizar"
+version: "1.0"
+date-released: "2026-12-23"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Optimal incentives for energy storage devices"
+  authors:
+    - family-names: "Aïd"
+      given-names: "René"
+    - family-names: "Féron"
+      given-names: "Olivier"
+    - family-names: "Touzi"
+      given-names: "Nizar"
+  journal: "Energy Economics"
+  status: submitted
+  year: 2026

@@ -11,7 +11,6 @@ contract, in the stationary 24-hour periodic regime, and compares the optimal co
 subsidy over a range of storage capacities.
 
 ## Quick start
-First download the data and build the file `data/Data_France_Load_2016_2025.csv` (see Data below).
 
 Requirements: Python ≥ 3.10 and the packages listed in `requirements.txt`.
 
@@ -53,22 +52,9 @@ stages other than `windows` reuse the files written by `windows`.
 
 ## Data
 
-The data are not included in this repository: the day-ahead prices published on the ENTSO-E
-Transparency Platform are owned by the power exchanges and cannot be redistributed. All series are
-available free of charge (after registration) on the
-[ENTSO-E Transparency Platform](https://transparency.entsoe.eu), for the bidding zone France,
-from 1 October 2016 to 30 September 2025:
-
-- Day-ahead prices (Transparency Regulation, Art. 12.1.D);
-- Actual total load (Art. 6.1.A);
-- Actual generation per production type (Art. 16.1.B&C).
-
-The scripts expect one hourly CSV file, `data/Data_France_Load_2016_2025.csv`, built from these series
-(series published at a finer resolution are averaged over each hour). Its format is described in
-`data/README.md`.
-
-The outputs of the study are provided in `results/`, so that all the numbers of the paper can be
-checked without the data.
+`data/Data_France_Load_2016_2025.csv`: hourly French day-ahead price, load and generation by technology,
+October 2016 – September 2025, from the [ENTSO-E Transparency Platform](https://transparency.entsoe.eu).
+See `data/README.md` for the columns.
 
 ## Code structure
 
