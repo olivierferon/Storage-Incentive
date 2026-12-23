@@ -10,7 +10,6 @@ authors:
     given-names: "Nizar"
 version: "1.0"
 date-released: "2026-12-23"
-license: MIT
 preferred-citation:
   type: article
   title: "Optimal incentives for energy storage devices"
