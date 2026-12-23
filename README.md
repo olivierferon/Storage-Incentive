@@ -107,5 +107,5 @@ See `CITATION.cff`, or cite the paper above.
 
 ## License
 
-The code is released under the MIT License (`LICENSE`). The data are ENTSO-E data, subject to the terms
-of use of the ENTSO-E Transparency Platform.
+All rights reserved by the authors. The code is made available for the replication of the paper.
+The data are ENTSO-E data, subject to the terms of use of the ENTSO-E Transparency Platform.
